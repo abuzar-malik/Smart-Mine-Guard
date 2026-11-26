@@ -1,0 +1,11 @@
+# Build output
+build/
+*.bin
+*.elf
+*.map
+*.hex
+.pio/
+# Local IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db
